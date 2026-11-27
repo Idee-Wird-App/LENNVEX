@@ -14,3 +14,7 @@ Die überarbeiteten Schaltflächen im Nano-Glass-Stil wurden auf einem Samsung-G
 - Einen vollständigen Ablauf im Flugmodus prüfen, von der Transkription bis zum Speichern und Exportieren.
 
 Weitere Entwicklungsupdates erscheinen hier, sobald neue Meilensteine erreicht sind.
+
+## App-Vorschau
+
+<img src="lennvex-player-vorschau.png" alt="Bearbeitete Vorschau des LENNVEX-Players im Nano-Glass-Design" width="360">
