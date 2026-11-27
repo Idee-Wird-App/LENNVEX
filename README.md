@@ -1,5 +1,7 @@
 # LENNVEX
 
+**Deutsch** · [English](README.en.md)
+
 **Android-App für Offline-Transkription und -Übersetzung · In Entwicklung bei IdeeWirdApp**
 
 LENNVEX soll gesprochene Inhalte auf Android direkt auf dem Gerät in Text umwandeln und übersetzen. Persönliche Aufnahmen und Texte sollen für diese Verarbeitung auf dem Gerät bleiben.
