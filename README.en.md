@@ -6,14 +6,13 @@
 
 LENNVEX is designed to transcribe speech and translate text directly on Android devices. Personal recordings and text are intended to stay on the device during processing.
 
-## Development update · November 27, 2026
+## Development update · November 30, 2026
 
-We reviewed the updated Nano Glass controls on a Samsung device. Our next step is to improve text contrast in the text recognition (OCR) and translation screens.
+We improved readability on the text recognition (OCR) and translation screens and tested the changes on a Samsung device. In an airplane mode test, we transcribed an English audio recording directly on the device, translated it into German, saved it, and exported it as text.
 
 ## What's next
 
-- Improve readability in the text recognition and translation screens.
-- Test the full workflow in airplane mode, from transcription through saving and exporting.
+We're testing how LENNVEX can use neighboring lines to improve translations of short dialogue lines. Each translation should remain linked to its original subtitle line and timestamps.
 
 We'll post further updates here as we reach new milestones.
 
