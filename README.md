@@ -6,13 +6,15 @@
 
 LENNVEX soll gesprochene Inhalte auf Android direkt auf dem Gerät in Text umwandeln und übersetzen. Persönliche Aufnahmen und Texte sollen für diese Verarbeitung auf dem Gerät bleiben.
 
-## Entwicklungsupdate · 30. November 2026
+## Entwicklungsupdate · 10. Dezember 2026
 
-Wir haben die Lesbarkeit in der Texterkennung (OCR) und der Übersetzungsansicht verbessert und auf einem Samsung-Gerät geprüft. In einem Test im Flugmodus haben wir eine englische Audioaufnahme direkt auf dem Gerät transkribiert, ins Deutsche übersetzt, gespeichert und als Text exportiert.
+Nach der Dateiauswahl öffnet „Optionen“ im Videoplayer drei Möglichkeiten. Du kannst den Ton transkribieren, den Text übersetzen lassen oder übersetzte Video-Untertitel anzeigen. Nach der Auswahl erscheinen die passenden Einstellungen und eine gemeinsame Starttaste. Ein Balken zeigt den Fortschritt während der Verarbeitung.
+
+Auf einem Android-Gerät haben wir ein englisches Video transkribiert und deutsche Untertitel erzeugt. Im Player konnten wir Original und Übersetzung einzeln oder zusammen anzeigen. Die beiden SRT-Exporte hatten im Test identische Zeitfenster. Die gespeicherte Arbeit ließ sich nach einem App-Neustart wieder öffnen.
 
 ## Als Nächstes
 
-Wir prüfen, wie LENNVEX kurze Dialogzeilen mithilfe benachbarter Zeilen besser übersetzen kann. Jede Übersetzung soll dabei ihrer ursprünglichen Untertitelzeile und deren Zeitmarken zugeordnet bleiben.
+Wir prüfen die Übersetzung mit längeren Dialogen und weiteren Sprachrichtungen. Dabei achten wir auf die Textqualität, die Zuordnung zur gesprochenen Stelle und die Laufzeit.
 
 Weitere Entwicklungsupdates erscheinen hier, sobald neue Meilensteine erreicht sind.
 
