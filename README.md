@@ -8,6 +8,20 @@ LENNVEX soll gesprochene Inhalte auf Android direkt auf dem Gerät in Text umwan
 
 ## Entwicklungstagebuch
 
+### 13. Dezember 2026 · QA-Builds 0061 bis 0066
+
+- **OCR-Optionen und Tests (0061–0062).** Für Fotos, Bilder und PDFs lassen sich Seitenlayout, Schwarz-Weiß-Verfahren und der Auflösungshinweis einstellen. Wir haben unter anderem Otsu und Sauvola auf dem Gerät verglichen.
+- **Spaltenvorschau (0063).** Bei geeigneten Vorlagen schlägt LENNVEX eine Trennlinie vor. Sie lässt sich verschieben. Vor der Übernahme kann man den Text der beiden Spalten getrennt prüfen.
+- **OCR-Sprachen (0064).** Die Texterkennung läuft lokal und startet in der Einstellung „Automatisch“. Diese deckt derzeit acht Sprachen ab. Über die durchsuchbare Auswahl stehen 100 Sprachmodelle manuell bereit.
+- **Bedienung und Glasdesign (0065–0066).** Info-Linsen erklären Sprachauswahl, Start und OCR-Optionen direkt am jeweiligen Knopf. Auch Auswahllisten und Dialoge haben jetzt das LENNVEX-Glasdesign mit heller Schrift. Zwölf automatisierte Gerätetests bestanden auf dem Galaxy A54.
+
+Die Änderungen sind in internen Test-Builds. Weitere Prüfungen mit echten Dokumentfotos stehen noch aus.
+
+### 11.–12. Dezember 2026 · QA-Builds 0058 und 0060
+
+- **Stillstellen in Untertiteln (0058).** In einem Referenzdialog wurde ein überflüssiger Hinweis auf Stille entfernt. Die vier gesprochenen Untertitelblöcke und ihre Zeitfenster blieben gleich.
+- **Lokale OCR (0060).** Wir haben Tesseract 5.5.5 Fast für gedruckten Text in einem eigenen QA-Build geprüft. Bei den synthetischen Testdokumenten wurden alle 85 regulären PDF-Seiten korrekt verarbeitet.
+
 ### 10. Dezember 2026 · QA-Builds 0041 bis 0057
 
 - **Videoplayer und Bedienung (0041–0046).** Die Starttaste ist größer, der Fortschritt steht direkt darunter. Erweiterte Einstellungen sind übersichtlicher gruppiert. Kurze Hinweise erklären das Erkennungsprofil und die Optionen für die Übersetzung.
@@ -38,7 +52,7 @@ Wir haben die öffentliche Projektseite mit der ersten Player-Vorschau veröffen
 
 ## Als Nächstes
 
-Als Nächstes prüfen wir, wie sich überflüssige Untertitel in stillen Abschnitten vermeiden lassen. Danach messen wir die Wartezeit erneut mit demselben Dialog. Weitere Dialoge und Sprachrichtungen folgen.
+Als Nächstes testen wir die Texterkennung mit echten Dokumentfotos bei Tageslicht. Dabei schauen wir insbesondere auf Schatten, kleine Schrift und die Lesereihenfolge bei mehreren Spalten.
 
 ## Erste App-Vorschau vom 27. November 2026
 

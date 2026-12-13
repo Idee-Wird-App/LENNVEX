@@ -8,6 +8,20 @@ LENNVEX is designed to transcribe speech and translate text directly on Android 
 
 ## Development log
 
+### December 13, 2026 · QA builds 0061 to 0066
+
+- **OCR options and tests (0061–0062).** Photos, images, and PDFs now have settings for page layout, binarization, and the resolution hint. We compared Otsu and Sauvola on the device.
+- **Column preview (0063).** LENNVEX suggests a dividing line when the layout allows. You can move the line and check the text from each column separately before applying the result.
+- **OCR languages (0064).** Text recognition runs on the device and defaults to automatic language selection. Automatic selection currently covers eight languages. A searchable list offers 100 language models for manual selection.
+- **Controls and glass design (0065–0066).** Help icons sit next to the language selector, Start button, and OCR options. Pickers and dialogs now use the LENNVEX glass design with light text. Twelve automated device tests passed on the Galaxy A54.
+
+These changes are in internal QA builds. Testing with real document photos is still pending.
+
+### December 11–12, 2026 · QA builds 0058 and 0060
+
+- **Silent sections in subtitles (0058).** We removed an unwanted silence marker from a reference dialogue. The four spoken subtitle blocks and their time ranges stayed the same.
+- **On-device OCR (0060).** We tested Tesseract 5.5.5 Fast for printed text in a separate QA build. All 85 regular PDF pages in our synthetic tests were processed correctly.
+
 ### December 10, 2026 · QA builds 0041 to 0057
 
 - **Video player and controls (0041–0046).** The Start button is larger, with progress shown directly below it. Advanced settings are grouped by purpose. Short hints explain the speech recognition profile and translation options.
@@ -38,7 +52,7 @@ We published the project page with the first player preview and reviewed the upd
 
 ## What's next
 
-Next, we’ll check how to prevent unnecessary captions during silent passages. Then we’ll measure processing time again on the same dialogue. More dialogue samples and language pairs will follow.
+Next, we’ll test text recognition on real documents photographed in daylight, with particular attention to shadows, small print, and multi-column reading order.
 
 ## First app preview from November 27, 2026
 
