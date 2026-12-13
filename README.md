@@ -17,6 +17,14 @@ LENNVEX soll gesprochene Inhalte auf Android direkt auf dem Gerät in Text umwan
 
 Die Änderungen sind in internen Test-Builds. Weitere Prüfungen mit echten Dokumentfotos stehen noch aus.
 
+### Designvergleich
+
+Der Vorher-Nachher-Vergleich zeigt dieselbe Player-Ansicht. Aus der Kachel „OCR“ ist „Foto“ mit Kamerasymbol geworden. Navigation und Play-Taste verwenden jetzt räumliche Glas-Symbole. Die Info-Linse am Player öffnet eine Erklärung direkt dort, wo sie gebraucht wird.
+
+| Früheres Design | Überarbeitetes Design |
+| :---: | :---: |
+| <a href="lenvex-design-vorher.webp"><img src="lenvex-design-vorher.webp" alt="Früheres LENNVEX-Design mit flachen Symbolen und der Kachel OCR" width="275"></a> | <a href="lenvex-design-nachher.webp"><img src="lenvex-design-nachher.webp" alt="Überarbeitetes LENNVEX-Design mit Glas-Symbolen, Foto-Kachel und Info-Linse am Player" width="275"></a> |
+
 ### 11.–12. Dezember 2026 · QA-Builds 0058 und 0060
 
 - **Stillstellen in Untertiteln (0058).** In einem Referenzdialog wurde ein überflüssiger Hinweis auf Stille entfernt. Die vier gesprochenen Untertitelblöcke und ihre Zeitfenster blieben gleich.

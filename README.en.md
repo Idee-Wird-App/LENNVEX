@@ -17,6 +17,14 @@ LENNVEX is designed to transcribe speech and translate text directly on Android 
 
 These changes are in internal QA builds. Testing with real document photos is still pending.
 
+### Design comparison
+
+The screenshots show the same player view before and after the redesign. The “OCR” tile became “Foto” (Photo), with a camera icon. The navigation and Play button now use three-dimensional glass icons, and the player has a help button right where it is needed.
+
+| Earlier design | Updated design |
+| :---: | :---: |
+| <a href="lenvex-design-vorher.webp"><img src="lenvex-design-vorher.webp" alt="Earlier LENNVEX design with flat icons and the OCR tile" width="275"></a> | <a href="lenvex-design-nachher.webp"><img src="lenvex-design-nachher.webp" alt="Updated LENNVEX design with glass icons, the Photo tile, and a help icon on the player" width="275"></a> |
+
 ### December 11–12, 2026 · QA builds 0058 and 0060
 
 - **Silent sections in subtitles (0058).** We removed an unwanted silence marker from a reference dialogue. The four spoken subtitle blocks and their time ranges stayed the same.
