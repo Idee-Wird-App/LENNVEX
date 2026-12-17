@@ -8,6 +8,14 @@ LENNVEX soll gesprochene Inhalte auf Android direkt auf dem Gerät in Text umwan
 
 ## Entwicklungstagebuch
 
+### 17. Dezember 2026 · QA 0067 und die neue OCR-Testversion
+
+Wie liest LENNVEX ein deutsches Formular, wenn das Handy auf Polnisch eingestellt ist? Im simulierten polnischen Gerätekontext schlug die Testversion für deutsche und französische Formulare Polnisch als Übersetzungsziel vor. Die vollständige Übersetzung prüfen wir separat.
+
+Seit QA 0067 erklären einzelne Info-Schaltflächen die OCR-Optionen. Die Fotovorschau zeigt den Zuschnitt vor der Erkennung. Auf dem Galaxy A54 ließen sich 100 lokale OCR-Modelle einschließlich Schriftvarianten öffnen. Bei je einer synthetischen Bildprobe pro Modell erkannte die Automatik 94 Sprachen richtig, ließ drei offen und wählte drei falsch. 52 Texte stimmten nach Vereinheitlichung der Zwischenräume vollständig mit der Vorlage überein.
+
+Bei sechs Kamerafotos gedruckter Testblätter erkannte LENNVEX jeweils Deutsch. Auf einem Blatt mit Schatten standen alle zehn Angaben im Text, aber beim Lesen der ganzen Seite ging die Zuordnung zu den beiden Aufträgen verloren. Die getrennte Verarbeitung der Spalten löste diesen Fall in einem früheren Versuch. Jetzt prüfen wir das Zusammenspiel mit der Sprachautomatik.
+
 ### 13. Dezember 2026 · QA-Builds 0061 bis 0066
 
 - **OCR-Optionen und Tests (0061–0062).** Für Fotos, Bilder und PDFs lassen sich Seitenlayout, Schwarz-Weiß-Verfahren und der Auflösungshinweis einstellen. Wir haben unter anderem Otsu und Sauvola auf dem Gerät verglichen.
