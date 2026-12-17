@@ -8,6 +8,14 @@ LENNVEX is designed to transcribe speech and translate text directly on Android 
 
 ## Development log
 
+### December 17, 2026 · QA 0067 and the new OCR test app
+
+What happens when someone scans a German form on a phone set to Polish? In a simulated Polish device context, the test app suggested Polish as the translation target for German and French forms. We still need to verify the complete translation workflow.
+
+QA 0067 introduced individual explanations for OCR settings. A photo preview shows the crop before recognition. On a Galaxy A54, we opened 100 local OCR models, including script variants. With one synthetic image per model, the app identified 94 languages correctly, left three undecided and chose three incorrectly. After whitespace normalization, 52 texts matched their references exactly.
+
+The app identified German in six photos of printed test sheets. Whole-page recognition found all ten details on a shadowed page but lost their association with the two orders. Processing the columns separately solved that case in an earlier experiment. We are now testing how this works with automatic language selection.
+
 ### December 13, 2026 · QA builds 0061 to 0066
 
 - **OCR options and tests (0061–0062).** Photos, images, and PDFs now have settings for page layout, binarization, and the resolution hint. We compared Otsu and Sauvola on the device.
