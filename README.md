@@ -8,6 +8,14 @@ LENNVEX soll gesprochene Inhalte auf Android direkt auf dem Gerät in Text umwan
 
 ## Entwicklungstagebuch
 
+### 18. Dezember 2026 · Wenn der richtige Betrag in der falschen Zeile steht
+
+Was passiert, wenn Miete und Strom in einer Tabelle ihre Beträge tauschen? Die Summe stimmt weiterhin. Deshalb prüfen wir in der Android-Testversion auch, ob Bezeichnung und Betrag zusammenbleiben.
+
+Auf dem Galaxy A54 haben wir eigene Dokumentfotos mit und ohne Schatten sowie öffentliche Berliner Preislisten untersucht. Bei einer aufrecht gedrehten Preisliste erkannte die Texterkennung alle zwölf geprüften Preise, gab sie aber getrennt von den Positionsnummern aus. Ein Versuch mit den Zeilenpositionen brachte neun exakte Zuordnungen. Bei drei Nummern wurde ein Punkt als Komma gelesen.
+
+Auch kleine Zeichen wie die Hochzahl in m² und das Komma in einem Geldbetrag testen wir gezielt. Die Verarbeitung läuft lokal auf dem Gerät. Die neue Erkennung ist noch in der Erprobung.
+
 ### 17. Dezember 2026 · QA 0067 und die neue OCR-Testversion
 
 Wie liest LENNVEX ein deutsches Formular, wenn das Handy auf Polnisch eingestellt ist? Im simulierten polnischen Gerätekontext schlug die Testversion für deutsche und französische Formulare Polnisch als Übersetzungsziel vor. Die vollständige Übersetzung prüfen wir separat.
