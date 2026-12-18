@@ -8,6 +8,14 @@ LENNVEX is designed to transcribe speech and translate text directly on Android 
 
 ## Development log
 
+### December 18, 2026 · When the right amount lands on the wrong line
+
+What happens if rent and electricity swap amounts in a table? The total still adds up. That’s why we’re testing whether each amount stays with its label in our Android test app.
+
+On a Galaxy A54, we tested document photos with and without shadows and public price lists from Berlin. After we rotated one price list upright, OCR found all twelve prices we checked but returned them separately from their item numbers. Using line positions gave us nine exact matches. In the other three item numbers, OCR read a period as a comma.
+
+We’re also testing small details such as the superscript in m² and decimal separators in prices. Processing runs locally on the device. These changes are still experimental.
+
 ### December 17, 2026 · QA 0067 and the new OCR test app
 
 What happens when someone scans a German form on a phone set to Polish? In a simulated Polish device context, the test app suggested Polish as the translation target for German and French forms. We still need to verify the complete translation workflow.
