@@ -8,6 +8,16 @@ LENNVEX soll gesprochene Inhalte auf Android direkt auf dem Gerät in Text umwan
 
 ## Entwicklungstagebuch
 
+### 19. Dezember 2026 · Wie viel Arbeit lässt sich bei der Übersetzung sparen?
+
+Bei einem Foto mit zwölf Textabschnitten gab LENNVEX dem Übersetzer zwölfmal dieselbe Anweisung. Wir haben ausprobiert, ob das Smartphone den Anfang einmal berechnen und für die folgenden Abschnitte wiederverwenden kann. Den Zustand speichern wir im Arbeitsspeicher, bevor der erste Text aus dem Dokument dazukommt. Nach dem Dokument geben wir ihn wieder frei.
+
+Im Vergleich auf einem Samsung Galaxy A54 sank die mittlere Wartezeit für ein Foto von rund 69 auf 52 Sekunden. Bei sechs Fotos waren es rund 172 statt 230 Sekunden. Je Variante haben wir zweimal gemessen. Alle 110 Antworten der optimierten Variante stimmten mit der bisherigen Ausgabe überein. Das schließt auch bekannte Fehler ein. Die Zeiten stammen aus dem R54-Versuch mit denselben Testfotos und gelten für Deutsch nach Polnisch.
+
+Eine kürzere Anweisung war teilweise schneller, änderte aber auch Übersetzungen. Deshalb behalten wir die vollständige Anweisung. Bei drei kurzen Texten war die CPU auf diesem Gerät schneller als die getesteten GPU-Varianten.
+
+Die neue Android-Testfassung R55 enthält diese Optimierung und eine Mehrfachauswahl für Fotos. Bis zu zwei Bilder werden gleichzeitig gelesen. Beim Prüfen bleibt die Auswahlreihenfolge erhalten. Die Verarbeitung läuft lokal. Im Gerätetest blieben Miete und Strom nach der Übersetzung den richtigen Beträgen zugeordnet. Die persönliche Abnahme steht noch aus.
+
 ### 18. Dezember 2026 · Wenn der richtige Betrag in der falschen Zeile steht
 
 Was passiert, wenn Miete und Strom in einer Tabelle ihre Beträge tauschen? Die Summe stimmt weiterhin. Deshalb prüfen wir in der Android-Testversion auch, ob Bezeichnung und Betrag zusammenbleiben.
@@ -76,7 +86,7 @@ Wir haben die öffentliche Projektseite mit der ersten Player-Vorschau veröffen
 
 ## Als Nächstes
 
-Als Nächstes testen wir die Texterkennung mit echten Dokumentfotos bei Tageslicht. Dabei schauen wir insbesondere auf Schatten, kleine Schrift und die Lesereihenfolge bei mehreren Spalten.
+Als Nächstes prüfen wir die Mehrfachauswahl und Übersetzung mit verschiedenen Sprachen, kleinen Maßeinheiten, Kassenbons und mehrspaltigen Dokumenten. Außerdem testen wir Abbrüche und knappen Arbeitsspeicher.
 
 ## Erste App-Vorschau vom 27. November 2026
 

@@ -8,6 +8,16 @@ LENNVEX is designed to transcribe speech and translate text directly on Android 
 
 ## Development log
 
+### December 19, 2026 · How much work can the translator skip?
+
+For one photo containing twelve text sections, LENNVEX processed the same translation instruction twelve times. We tested whether the phone could process that instruction once and reuse the result for later sections. The app captures this state in memory before adding any document text and releases it after each document.
+
+On a Samsung Galaxy A54, the average wait for one photo fell from about 69 to 52 seconds. Six photos took about 172 seconds instead of 230. We ran each configuration twice. All 110 responses from the optimized version matched the previous output, including known errors. These timings come from the R54 experiment using the same German test photos translated into Polish.
+
+A shorter instruction sometimes ran faster but changed translations. We kept the full instruction. For three short texts, the CPU on this phone also beat both GPU configurations we tested.
+
+The R55 Android test version includes the optimization and a multiple-photo picker. It reads up to two images at a time and keeps the selected order for review. Processing stays on the device. In our device test, rent and electricity kept their correct amounts after translation. Hands-on acceptance testing is still pending.
+
 ### December 18, 2026 · When the right amount lands on the wrong line
 
 What happens if rent and electricity swap amounts in a table? The total still adds up. That’s why we’re testing whether each amount stays with its label in our Android test app.
@@ -76,7 +86,7 @@ We published the project page with the first player preview and reviewed the upd
 
 ## What's next
 
-Next, we’ll test text recognition on real documents photographed in daylight, with particular attention to shadows, small print, and multi-column reading order.
+We’ll test the new photo picker and translations with different languages, small units of measurement, receipts and multi-column documents. We’ll also check what happens if a user cancels or the phone runs low on memory.
 
 ## First app preview from November 27, 2026
 
