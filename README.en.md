@@ -8,6 +8,16 @@ LENNVEX is designed to transcribe speech and translate text directly on Android 
 
 ## Development log
 
+### December 23, 2026 · How a date scrambled two columns
+
+A workshop sheet listed two jobs side by side. Halfway through a sentence, the text jumped to the other job. The cause was near the top of the page. Our software mistook part of a date for a price and skipped column sorting for the entire sheet.
+
+In DualScan E, our Android test build, we now check the arrangement of text blocks section by section. We also take a closer look at individual characters. The diagonal stroke in Ø, for example, helps distinguish a diameter symbol from a zero.
+
+On a Samsung Galaxy A54, the text from all seven test photos matched the reference after we standardized whitespace and line breaks and accounted for the reading order of the source document. Text recognition took 59.5 seconds in total, up from 51.4 seconds. That works out to about one extra second per page.
+
+We also used these seven photos during development. Next we will test the same build on new documents with different fonts, numbers, tables and columns.
+
 ### December 19, 2026 · How much work can the translator skip?
 
 For one photo containing twelve text sections, LENNVEX processed the same translation instruction twelve times. We tested whether the phone could process that instruction once and reuse the result for later sections. The app captures this state in memory before adding any document text and releases it after each document.

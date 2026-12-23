@@ -8,6 +8,16 @@ LENNVEX soll gesprochene Inhalte auf Android direkt auf dem Gerät in Text umwan
 
 ## Entwicklungstagebuch
 
+### 23. Dezember 2026 · Warum ein Datum zwei Spalten durcheinanderbrachte
+
+Auf einem Werkstattblatt standen zwei Aufträge nebeneinander. Beim Lesen sprang der Text mitten im Satz zum anderen Auftrag. Der Auslöser stand viel weiter oben. Ein Teil des Datums sah für unsere Software wie ein Preis aus. Daraufhin übersprang sie die Spaltensortierung für das ganze Blatt.
+
+In der Android-Testversion DualScan E prüfen wir die Anordnung der Textblöcke jetzt abschnittsweise. Bei einzelnen Zeichen schauen wir genauer hin. So hilft der schräge Strich in einem Ø dabei, eine Durchmesserangabe von einer Null zu unterscheiden.
+
+Auf einem Samsung Galaxy A54 stimmten die Texte aller sieben Testfotos mit der Vorlage überein, nachdem wir Leerraum und Zeilenumbrüche vereinheitlicht und die Lesereihenfolge der Vorlage berücksichtigt hatten. Die Texterkennung dauerte insgesamt 59,5 statt 51,4 Sekunden. Das entspricht rund einer zusätzlichen Sekunde pro Seite.
+
+Diese sieben Aufnahmen haben uns auch bei der Entwicklung geholfen. Als Nächstes prüfen wir die unveränderte Testversion mit neuen Schriften, Zahlen, Tabellen und Spalten.
+
 ### 19. Dezember 2026 · Wie viel Arbeit lässt sich bei der Übersetzung sparen?
 
 Bei einem Foto mit zwölf Textabschnitten gab LENNVEX dem Übersetzer zwölfmal dieselbe Anweisung. Wir haben ausprobiert, ob das Smartphone den Anfang einmal berechnen und für die folgenden Abschnitte wiederverwenden kann. Den Zustand speichern wir im Arbeitsspeicher, bevor der erste Text aus dem Dokument dazukommt. Nach dem Dokument geben wir ihn wieder frei.
